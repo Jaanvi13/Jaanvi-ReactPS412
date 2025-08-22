@@ -1,24 +1,36 @@
-import logo from './logo.svg';
+import React from 'react';
+import {Routes,Route} from 'react-router-dom';
 import './App.css';
+import About from './About';
+import Contact from './Contact';
+import Menu from './Menu';
+import Error from './Error';
+import User from './user';
+import MyClass from './ClassComp';
+import Example from './Example';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <Menu />
+    <MyClass />
+    <Example text='Random Text' abc='Sample Text' />
+
+
+      <Routes>
+
+        <Route path='/about' Component={About}></Route>
+        
+        {/* <Route path='/Contact' Component={()=>{<contact />}}></Route> */}
+
+        <Route path='/Contact' element={<Contact/>} />
+        
+        <Route path= '*' Component={Error} />
+
+        <Route path='/user/:fname/:lname' Component={User} />
+        
+      </Routes>
+    </>
   );
 }
 

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Jaanvi-ReactPS412/static/css/main.3422a06f.css",
+    "main.js": "/Jaanvi-ReactPS412/static/js/main.a50df0bc.js",
+    "static/js/453.63d1e0a2.chunk.js": "/Jaanvi-ReactPS412/static/js/453.63d1e0a2.chunk.js",
+    "index.html": "/Jaanvi-ReactPS412/index.html",
+    "main.3422a06f.css.map": "/Jaanvi-ReactPS412/static/css/main.3422a06f.css.map",
+    "main.a50df0bc.js.map": "/Jaanvi-ReactPS412/static/js/main.a50df0bc.js.map",
+    "453.63d1e0a2.chunk.js.map": "/Jaanvi-ReactPS412/static/js/453.63d1e0a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3422a06f.css",
+    "static/js/main.a50df0bc.js"
+  ]
+}
